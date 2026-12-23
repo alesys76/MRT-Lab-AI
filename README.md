@@ -89,6 +89,10 @@ For ONNX CPU-only installations, use `.\.venv\Scripts\python.exe -m pip install 
    $env:MRTLAB_LLAMA_SERVER_BIN = "path\to\llama-server.exe"
    ```
 
+## Citation
+
+Version 1.0.0 is archived on Zenodo under [DOI 10.5281/zenodo.25562960](https://doi.org/10.5281/zenodo.25562960). See [CITATION.cff](CITATION.cff) for citation metadata.
+
 ## Documentation
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — Module layout, data flow, DICOM contract, ONNX/DirectML & optional Qwen integration

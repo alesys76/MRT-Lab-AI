@@ -19,7 +19,7 @@
 - [x] Staged file types, private-data patterns, common credential patterns and ignore rules reviewed; no DICOM, checkpoint or image binaries staged.
 - [x] Private GitHub push approved and completed; destination confirmed private and remote main verified.
 - [x] Public release v1.0.0 published with explicit approval; repository visibility and anonymous release access verified.
-- [ ] Zenodo archive and DOI, pending approval.
+- [x] Zenodo software archive published with explicit approval: [10.5281/zenodo.25562960](https://doi.org/10.5281/zenodo.25562960); public record and archive checksum verified.
 - [ ] Reddit and Kaggle experience reports, pending approval.
 
 ## Research limitations
