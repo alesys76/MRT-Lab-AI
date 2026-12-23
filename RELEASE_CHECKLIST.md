@@ -17,7 +17,7 @@
 - [x] Research-only scope and absence of clinical validation documented.
 - [x] Git initialized locally on main.
 - [x] Staged file types, private-data patterns, common credential patterns and ignore rules reviewed; no DICOM, checkpoint or image binaries staged.
-- [ ] Private GitHub push, pending owner approval and verification that the destination is private.
+- [x] Private GitHub push approved and completed; destination confirmed private and remote main verified.
 - [ ] Public release v1.0.0 and repository visibility change, pending explicit approval.
 - [ ] Zenodo archive and DOI, pending approval.
 - [ ] Reddit and Kaggle experience reports, pending approval.
