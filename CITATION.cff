@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this technical proof of concept, please cite it as below."
+title: "MRT-Lab AI: Local Knee MRI Research & DirectML XAI Proof of Concept"
+version: "1.0.0"
+date-released: "2026-12-23"
+type: software
+repository-code: https://github.com/alesys76/MRT-Lab-AI
+license: MIT
+authors:
+  - family-names: "alesys76"
+abstract: >-
+  Local research-only proof of concept for knee MRI DICOM inspection,
+  verified PyTorch-to-ONNX FP32 conversion, Windows AMD DirectML execution,
+  occlusion/Grad-CAM explainability, and a PySide6 workstation.
+  Not a medical device.
+keywords:
+  - mri
+  - onnx
+  - directml
+  - explainable-ai
+  - dicom
+  - research-software
