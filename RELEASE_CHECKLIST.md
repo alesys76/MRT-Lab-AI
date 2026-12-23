@@ -18,7 +18,7 @@
 - [x] Git initialized locally on main.
 - [x] Staged file types, private-data patterns, common credential patterns and ignore rules reviewed; no DICOM, checkpoint or image binaries staged.
 - [x] Private GitHub push approved and completed; destination confirmed private and remote main verified.
-- [ ] Public release v1.0.0 and repository visibility change, pending explicit approval.
+- [x] Public release v1.0.0 published with explicit approval; repository visibility and anonymous release access verified.
 - [ ] Zenodo archive and DOI, pending approval.
 - [ ] Reddit and Kaggle experience reports, pending approval.
 
